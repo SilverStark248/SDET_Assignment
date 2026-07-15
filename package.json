@@ -1,0 +1,24 @@
+{
+  "name": "sdet_assignment",
+  "version": "1.0.0",
+  "description": "This repository contains the complete automation solution for the Automation Anywhere evaluation assignment, featuring structural UI validations and backend API regression suites.",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.1",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
